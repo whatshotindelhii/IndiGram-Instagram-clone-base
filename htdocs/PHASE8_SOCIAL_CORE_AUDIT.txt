@@ -1,0 +1,43 @@
+INDIGRAM PHASE 8 — SOCIAL CORE UPDATE
+
+Base: latest supplied project patch (IndiGram_Complete_UI_CSS_Audit_Fix_v2.zip)
+
+IMPLEMENTED IN THIS UPDATE
+1. Feed pagination: 20 posts per page with a Load more link.
+2. Shared post cards: Save/Unsave action and Report link.
+3. Saved posts page: saved.php lists the signed-in user's saved posts.
+4. Follow workflow:
+   - Public accounts: follow immediately.
+   - Private accounts: send follow request.
+   - Request owner can confirm or delete pending requests.
+   - Requester can cancel a pending request or unfollow.
+5. Followers and Following list pages with private-account visibility checks.
+6. Profile follower/following counts are clickable.
+7. Profile Saved tab now opens saved.php.
+8. Save action validates that the viewer can access the post before saving.
+
+DATABASE
+Import database/phase8_social_core_migration.sql.
+It creates follow_requests. Existing follows remain intact and are treated as accepted follows.
+
+STILL PENDING AFTER PHASE 8
+- Follow notifications and request push/email alerts.
+- Block/mute user workflows and private-account discovery refinements.
+- Edit/delete comments and threaded reply UI.
+- Multiple image/video post carousel and upload studio improvements.
+- Post pinning, reposts, tagged posts, hashtag landing pages/trending.
+- True infinite scroll (this release uses page-based Load more).
+- Saved collections/folders.
+- Story highlights, full-screen Cine and messaging/notifications completion.
+- Live hosting and database testing.
+
+INSTALL
+1. Back up website and database.
+2. Merge the top-level htdocs contents into hosting htdocs.
+3. Preserve config files and installed.lock.
+4. Import database/phase8_social_core_migration.sql using phpMyAdmin.
+5. Hard refresh the browser.
+6. Test public follow, private follow request, accept/reject, unfollow, save/unsave and pagination with two test accounts.
+
+VALIDATION
+PHP syntax lint and ZIP integrity checks are performed locally. This is not a live-hosting test.

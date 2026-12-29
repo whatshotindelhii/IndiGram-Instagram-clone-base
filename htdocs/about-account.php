@@ -1,0 +1,3 @@
+<?php
+declare(strict_types=1); require_once __DIR__.'/app/bootstrap.php'; $u=require_login(); page_start('About this account');?>
+<section class="feature-placeholder about-card"><div class="mini-avatar large"><?=e(strtoupper(substr($u['full_name'],0,1)))?></div><h1>@<?=e($u['username'])?></h1><p>About this account</p><div class="about-row"><span>Account created</span><b><?=e(date('F Y',strtotime($u['created_at'])))?></b></div><div class="about-row"><span>Account privacy</span><b><?=$u['is_private']?'Private':'Public'?></b></div><div class="about-row"><span>Email verification</span><b><?=!empty($u['email_verified'])?'Verified':'Not verified'?></b></div><a class="primary-link" href="profile.php">Close</a></section><?php page_end();?>

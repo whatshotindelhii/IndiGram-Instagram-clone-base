@@ -1,0 +1,5 @@
+<?php
+declare(strict_types=1); require_once __DIR__.'/app/bootstrap.php'; require_once __DIR__.'/app/phase2.php';
+$me=require_login();
+$q=db()->prepare("SELECT p.*,u.username,u.full_name,u.is_private,(SELECT file_path FROM post_media pm WHERE pm.post_id=p.id ORDER BY pm.sort_order,pm.id LIMIT 1) media FROM posts p JOIN users u ON u.id=p.user_id WHERE p.status='published' AND p.visibility='public' AND u.is_private=0 AND u.status='active' ORDER BY p.created_at DESC LIMIT 60");$q->execute();$items=$q->fetchAll();
+page_start('Explore');?><div class="explore-wrap"><div class="explore-heading"><h1>Explore</h1><p>Discover public posts from the IndiGram community.</p></div><?php if(!$items):?><div class="empty-feed"><h2>Nothing to explore yet</h2><p>Public posts will appear here as the community grows.</p></div><?php else:?><div class="profile-grid explore-grid"><?php foreach($items as $p):?><a class="profile-tile" href="post.php?id=<?=(int)$p['id']?>"><?php if($p['media']):?><img src="<?=e($p['media'])?>" alt="Explore post"><?php else:?><div class="tile-placeholder">IndiGram</div><?php endif;?></a><?php endforeach;?></div><?php endif;?></div><?php page_end();?>

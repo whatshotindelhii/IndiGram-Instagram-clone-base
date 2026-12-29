@@ -1,0 +1,30 @@
+
+.p4-notification-copy{flex:1;min-width:0;color:inherit;text-decoration:none;font-size:13px;line-height:1.45}.p4-notification-copy strong{font-weight:800}.p4-notification-copy time{display:block;color:#9ba1ad;font-size:11px;margin-top:5px}.p4-read-all{display:flex;justify-content:flex-end;margin:-12px 0 12px}.p4-notification form{margin-left:auto}.p4-notification.unread{border-left:3px solid #8065f5;background:#1b202a}.p4-notification{min-height:76px}.p4-inbox-title .p4-count{margin-left:8px}
+@media(max-width:700px){.p4-notification{gap:9px}.p4-notification-copy{font-size:12px}.p4-notification .p4-text-button{font-size:11px;padding:5px}}
+
+.p4-notification-copy:hover{text-decoration:underline}.p4-notification .p4-avatar{flex:0 0 48px}
+
+
+/* Remember-me and profile messaging actions */
+.ig-remember-row{display:flex!important;align-items:center!important;gap:9px!important;margin:2px 0 12px!important;color:#aeb6c4!important;font-size:12px!important}
+.ig-remember-row input{width:16px!important;height:16px!important;accent-color:#6476ff!important}
+.ig-remember-row span{display:inline!important}
+.ig-message-profile-button{display:inline-flex!important;align-items:center!important;justify-content:center!important;text-decoration:none!important;margin-left:8px!important;min-width:92px}
+.ig-follow-action{display:flex!important;align-items:center!important;gap:8px!important;flex-wrap:wrap!important}
+
+
+/* Profile actions, profile Cine tab and Cine discovery layout */
+.ig-profile-actions{display:flex!important;align-items:center!important;gap:9px!important;flex-wrap:wrap!important;margin-top:14px!important}
+.ig-profile-actions form{margin:0!important}
+.ig-profile-actions button,.ig-profile-message{display:inline-flex!important;align-items:center!important;justify-content:center!important;min-height:40px!important;padding:0 18px!important;border:0!important;border-radius:10px!important;background:#29364b!important;color:#fff!important;font-weight:750!important;font-size:13px!important;text-decoration:none!important}
+.ig-profile-message{background:#5368e8!important}
+.ig-profile-content-tabs{display:flex!important;justify-content:space-around!important;gap:8px!important;margin:18px 0 12px!important;border-top:1px solid #292e38!important;border-bottom:1px solid #292e38!important}
+.ig-profile-content-tabs a{flex:1!important;text-align:center!important;padding:14px 6px!important;color:#9da6b6!important;font-size:12px!important;font-weight:800!important;text-decoration:none!important}
+.ig-profile-content-tabs a.active{color:#fff!important;border-bottom:2px solid #fff!important}
+.ig-profile-cine-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:3px!important}
+.ig-profile-cine-grid>a{position:relative!important;display:block!important;aspect-ratio:9/16!important;overflow:hidden!important;background:#151923!important}
+.ig-profile-cine-grid video{width:100%!important;height:100%!important;object-fit:cover!important}
+.ig-profile-cine-grid>a>span{position:absolute!important;right:8px!important;top:8px!important;color:#fff!important;text-shadow:0 1px 5px #000!important}
+.p3-head p{margin:0!important;color:#aab4c3!important;font-size:12px!important}
+.p3-cine{scroll-margin-top:85px!important}
+.ig-install-cta,.ig-install-note{display:none!important}

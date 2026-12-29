@@ -1,0 +1,17 @@
+INDIGRAM PHASE 8 — SOCIAL CORE UPDATE
+
+Back up your current files and database first.
+Merge the contents of this ZIP's top-level htdocs/ folder into your website's htdocs folder.
+Do not overwrite config/app.php, config/database.php, config/mail.php or config/installed.lock.
+Import database/phase8_social_core_migration.sql in phpMyAdmin.
+No other migration is required by this update.
+
+Test with two accounts:
+- Follow a public account.
+- Request to follow a private account.
+- Accept and reject a follow request.
+- Cancel a pending request and unfollow.
+- Save and unsave a post; verify it appears in Saved.
+- Navigate feed pages with Load more.
+
+See PHASE8_SOCIAL_CORE_AUDIT.txt for completed and remaining work.

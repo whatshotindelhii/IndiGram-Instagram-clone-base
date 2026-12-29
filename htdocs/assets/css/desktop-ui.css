@@ -1,0 +1,82 @@
+
+/* IndiGram Web UI — Desktop layout (mobile interface remains separate) */
+:root{
+ --ig-ink:#17233b;--ig-muted:#748099;--ig-line:#e5eaf2;--ig-paper:#fff;
+ --ig-bg:#f4f6fb;--ig-navy:#14284b;--ig-blue:#315ee8;--ig-soft:#edf2ff;
+}
+@media (min-width: 769px){
+ html,body{min-height:100%;background:var(--ig-bg);color:var(--ig-ink)}
+ body{font-size:15px}
+ .top{
+  position:fixed;inset:0 auto 0 0;width:252px;height:100vh;z-index:100;
+  display:flex;flex-direction:column;align-items:stretch;gap:0;padding:30px 18px;
+  background:#fff;border:0;border-right:1px solid var(--ig-line);box-shadow:4px 0 22px #17233b08;
+ }
+ .top .brand{font-size:29px;letter-spacing:-1.5px;padding:0 12px;margin:0 0 8px}
+ .top>span{display:block;padding:0 14px;margin:0 0 42px;font-size:9px;letter-spacing:2.6px;font-weight:800;color:#91a0b8}
+ .top nav{width:100%;margin:0;display:flex;flex-direction:column;gap:7px}
+ .top nav a{display:flex;align-items:center;min-height:49px;padding:0 15px;border-radius:12px;color:#46536b;font-size:15px;font-weight:650;transition:.18s ease}
+ .top nav a:hover{background:#f1f4fa;color:var(--ig-navy);transform:translateX(2px)}
+ .wrap{max-width:1280px;margin:0 auto 0 252px;padding:38px 42px 70px;min-height:calc(100vh - 70px)}
+ footer{margin-left:252px;padding:24px;color:#98a2b5}
+ h1{font-size:30px;letter-spacing:-.8px;color:#17233b}
+ .card,.post-card,.side-card,.feed-head,.p3-card{
+  background:#fff;border:1px solid var(--ig-line);border-radius:20px;
+  box-shadow:0 8px 28px #1a2b4b08;
+ }
+ .feed-layout{max-width:1120px;grid-template-columns:minmax(0,700px) 280px;gap:28px;margin:0 auto}
+ .feed-head{padding:28px 30px;margin:0 0 22px}
+ .feed-head h1{margin-bottom:7px}
+ .feed-head .muted{margin:0 0 20px;color:var(--ig-muted)}
+ .feed-head .primary-link{margin-right:8px;padding:11px 17px;border-radius:11px}
+ .post-card{padding:19px;margin:0 0 22px;border-radius:20px}
+ .post-author{gap:13px;margin-bottom:16px}
+ .post-author strong,.post-author b{color:#1b2a46}
+ .post-image{max-height:720px;border-radius:14px;background:#f1f3f8}
+ .post-actions{padding-top:14px}
+ .side-card{padding:23px;top:30px}
+ .p3-wrap{max-width:900px;margin:0 auto;padding:0 0 70px}
+ .p3-head{padding:0 2px 14px;border-bottom:1px solid var(--ig-line)}
+ .p3-head h1{font-size:32px}
+ .p3-head a{font-weight:650;color:#52617b}
+ .p3-modes{gap:12px;margin:22px 0}
+ .p3-modes a{padding:14px 12px;border:1px solid #dce3ef;border-radius:13px;background:#fff;color:#40506b;font-size:12px;letter-spacing:.5px}
+ .p3-modes a:hover{border-color:#9eb4ed;background:#f8faff}
+ .p3-modes a.active{background:var(--ig-navy);border-color:var(--ig-navy);color:#fff;box-shadow:0 5px 14px #14284b24}
+ .p3-card{max-width:none;margin:0;padding:30px;background:#fff;color:var(--ig-ink);border-color:var(--ig-line);border-radius:20px}
+ .p3-card .muted,.p3-card small{color:#7b879b}
+ .p3-pickers{gap:16px}
+ .p3-pickers label{
+  min-height:190px;justify-content:center;gap:10px;padding:24px;
+  border:1.5px dashed #c8d3e5;border-radius:16px;background:#f8faff;color:#263a60;
+  transition:.18s ease;
+ }
+ .p3-pickers label:hover{border-color:#6d8fe8;background:#f2f6ff}
+ .p3-pickers span{font-size:34px;color:#315ee8}
+ .p3-pickers b{font-size:16px}
+ .p3-pickers small{font-size:12px}
+ .p3-pickers input{
+  width:100%;max-width:270px;padding:10px;border:1px solid #dce3ef;border-radius:10px;
+  background:#fff;color:#516079;font-size:12px;
+ }
+ .p3-card>label{margin:20px 0 0;color:#34435e;font-size:13px}
+ .p3-card textarea,.p3-card select,.p3-comment input{
+  margin-top:8px;padding:14px 15px;background:#fff;color:#1c2940;
+  border:1px solid #dce3ef;border-radius:12px;min-height:52px;
+ }
+ .p3-card textarea{min-height:130px}
+ .p3-card textarea:focus,.p3-card select:focus,.p3-comment input:focus{outline:3px solid #e6edff;border-color:#7898ed}
+ .p3-actions{margin-top:22px;gap:12px}
+ .p3-btn{padding:13px 20px;border-radius:11px;background:var(--ig-navy);font-size:14px}
+ .p3-btn:hover{background:#203d6d}
+ .p3-btn.secondary{background:#eef2f8;color:#34435e!important}
+ .p3-btn.secondary:hover{background:#e2e9f4}
+ .p3-story-list{gap:22px}
+ .p3-story-list span{width:68px;height:68px;background:#edf2ff;color:#243b69;border:3px solid #d85a98}
+ .p3-cine{max-width:620px;margin:20px auto;padding:18px;border:1px solid var(--ig-line);border-radius:18px;background:#fff}
+ .p3-cine video{max-height:680px;border-radius:13px;background:#101522}
+ .p3-nav{display:none}
+ .profile-page{max-width:1050px}
+ .profile-summary{max-width:850px;padding:22px 30px 34px}
+ .profile-tabs{border-color:var(--ig-line)}
+}

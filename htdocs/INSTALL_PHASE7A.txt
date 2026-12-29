@@ -1,0 +1,33 @@
+INDIGRAM PHASE 7A — ADMIN MODERATION & VERIFICATION
+
+Included:
+- User-submitted reports for posts, comments and user accounts.
+- Admin moderation queue with Review / Resolve / Dismiss actions.
+- Verification application form: Individual, Creator, Professional/Business.
+- Admin approval/rejection workflow and approved badge records.
+- Audit log entries for moderation and verification decisions.
+- Mobile bottom navigation corrected to Home, Cine, Messages, Search, Profile.
+  Create remains accessible from the header and desktop navigation.
+
+INSTALLATION
+1. BACK UP your current website files and database.
+2. Upload/merge the contents of the htdocs folder into your website's htdocs folder.
+   Do not overwrite config/database.php, config/app.php, config/mail.php or config/installed.lock.
+3. Open phpMyAdmin, select your IndiGram database, import:
+   database/phase7a_moderation_verification.sql
+4. Ensure your account has a row in admin_users. The existing admin dashboard already
+   uses this table for access. Do not expose admin access to untrusted accounts.
+5. Sign in and open /admin/moderation.php or /admin/verification.php.
+6. Users can submit a report through /report.php and request verification through
+   /verification-request.php.
+
+IMPORTANT LIMITATIONS
+- This patch is Phase 7A only. It does not include PWA installation files, push
+  notifications, payment processing, subscriptions or an Android APK.
+- Report targets are stored as typed IDs; this patch does not automatically remove
+  reported content. An admin reviews and decides.
+- Verification badge records are stored in user_verification_badges. Existing profile
+  pages are not modified to display badges automatically; that display integration
+  is a separate UI step.
+- No live hosting/database test was performed. PHP syntax and ZIP integrity checks
+  should be completed before deployment.

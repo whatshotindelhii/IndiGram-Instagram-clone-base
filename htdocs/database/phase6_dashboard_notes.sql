@@ -1,0 +1,5 @@
+-- Phase 6 dashboard uses existing Phase 1/2/3 tables.
+-- No database migration is required for the metrics currently shown.
+-- Reach, impressions, audience demographics and active-time metrics are
+-- intentionally not fabricated; they require additional event tracking and
+-- optional user profile fields in a later analytics instrumentation update.

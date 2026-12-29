@@ -1,0 +1,41 @@
+INDIGRAM PHASE 3 FINAL UI + FUNCTIONAL PATCH
+===========================================
+
+This is an UPDATE PATCH for the uploaded IndiGram htdocs project. It is not a fresh installation.
+
+WHAT THIS PATCH CHANGES
+- Replaces conflicting logged-in navigation with a consistent dark IndiGram shell.
+- Mobile bottom navigation is exactly: Home / Cine / Messages / Explore / Profile.
+- Desktop uses a left navigation sidebar and centered content.
+- Adds a final CSS layer to override legacy light/dark stylesheet collisions.
+- Reworks Cine into a vertically scrollable, snap-aligned video feed with autoplay/pause based on visibility, likes and comments.
+- Reworks Story viewer into an immersive screen and improves the active stories listing.
+- Adds the missing cine_views table to the Phase 3 migration and makes its view count unique per viewer.
+- Tightens public/private account visibility handling in the Phase 3 helper.
+- Removes duplicate camera file event handling in Create.
+
+BACKUP FIRST
+1. Download a full backup of the current htdocs folder.
+2. Export a full MySQL database backup.
+3. Do not delete or replace config/database.php, config/app.php, config/installed.lock, uploads, or user data.
+
+INSTALL
+1. Extract this ZIP on your computer.
+2. Upload/merge the contents of the `htdocs` folder into your existing hosting `htdocs` folder.
+3. Overwrite only matching application files when prompted. Keep your config files and uploads intact.
+4. Open phpMyAdmin and select the SAME IndiGram database used by the live site.
+5. Import `database/phase3_final_migration.sql` once.
+6. Confirm `uploads/phase3/` exists and is writable by PHP.
+7. Clear browser cache or open a private window and test Home, Create, Stories, Cine, Profile and navigation.
+
+IMPORTANT
+- This patch preserves the existing Phase 1 and Phase 2 database tables and account data.
+- `phase3_final_migration.sql` uses CREATE TABLE IF NOT EXISTS and an ALTER TABLE for post_media media_type. It is intended for the Phase 2 schema in this uploaded project. Take a DB backup before importing.
+- The current Messages page is still a placeholder. The navigation slot is now present, but real chat delivery is Phase 4 and is not falsely represented as complete.
+- Highlights, Close Friends management, advanced reel editor/transcoding, music library, live streaming and creator analytics are not implemented by this patch.
+- Mobile camera/gallery behavior depends on browser/device support. Gallery opens the photo library; Camera requests a capture using the browser file input. A browser may show its own camera/gallery chooser.
+- Video upload is limited by PHP hosting limits and the existing 25 MB application test limit. InfinityFree is not suitable for large-scale video streaming.
+- PHP syntax was checked locally. This package has not been deployed or tested against your live database/InfinityFree account. Verify on a backup/staging copy first.
+
+ROLLBACK
+Restore the backed-up htdocs files and database dump if any issue occurs.

@@ -1,0 +1,147 @@
+/* IndiGram Mobile UI — Phase B
+   Dedicated mobile interface. Desktop styles remain controlled by desktop-ui.css. */
+@media (max-width: 768px) {
+  :root {
+    --ig-mobile-bg: #f5f7fb;
+    --ig-mobile-ink: #17233b;
+    --ig-mobile-muted: #7b879b;
+    --ig-mobile-line: #e7ebf2;
+    --ig-mobile-navy: #14284b;
+    --ig-mobile-blue: #315ee8;
+  }
+  html, body { background: var(--ig-mobile-bg); color: var(--ig-mobile-ink); }
+  body { font-size: 14px; padding-bottom: calc(68px + env(safe-area-inset-bottom)); }
+  .top {
+    height: 58px; min-height: 58px; position: sticky; top: 0; z-index: 90;
+    display: flex; align-items: center; justify-content: flex-start;
+    padding: 0 17px; gap: 0; background: rgba(255,255,255,.97);
+    border: 0; border-bottom: 1px solid var(--ig-mobile-line);
+    box-shadow: 0 2px 12px rgba(20,40,75,.04);
+    backdrop-filter: blur(12px);
+  }
+  .top .brand { font-size: 25px; letter-spacing: -1.2px; font-weight: 850; color: var(--ig-mobile-navy); }
+  .top > span { display: none; }
+  .top nav { display: none !important; }
+  .wrap {
+    width: 100%; max-width: 680px; margin: 0 auto;
+    padding: 14px 12px 24px; min-height: calc(100vh - 58px);
+  }
+  h1 { font-size: 25px; letter-spacing: -.55px; }
+  h2 { font-size: 19px; }
+  .card, .post-card, .side-card, .feed-head, .p3-card {
+    border: 1px solid var(--ig-mobile-line); border-radius: 17px;
+    box-shadow: 0 4px 18px rgba(24,42,72,.045);
+  }
+  .feed-layout, .home-layout { display: block; width: 100%; max-width: 680px; }
+  .home-center { width: 100%; min-width: 0; }
+  .home-right { display: none !important; }
+  .feed-head {
+    padding: 19px 18px; margin: 0 0 13px;
+    background: linear-gradient(145deg,#fff 0%,#f8faff 100%);
+  }
+  .feed-head h1 { margin-bottom: 7px; }
+  .feed-head .muted { font-size: 13px; margin-bottom: 15px; }
+  .feed-head .primary-link { margin: 4px 6px 0 0; padding: 10px 14px; border-radius: 11px; }
+  .stories-strip {
+    height: auto; min-height: 104px; padding: 13px 12px; margin: 0 0 13px;
+    border: 1px solid var(--ig-mobile-line); border-radius: 15px; background: #fff;
+    gap: 17px; overflow-x: auto; overscroll-behavior-x: contain;
+    scrollbar-width: none;
+  }
+  .stories-strip::-webkit-scrollbar { display:none; }
+  .story-ring { width: 59px; height: 59px; }
+  .post-card {
+    padding: 13px; margin: 0 0 13px !important; border-radius: 17px !important;
+    background: #fff;
+  }
+  .post-author { gap: 10px; margin-bottom: 12px; }
+  .post-author .avatar { width: 43px; height: 43px; font-size: 18px; }
+  .post-author strong, .post-author b { font-size: 14px; }
+  .post-image { width: 100%; max-height: none; border-radius: 12px; object-fit: cover; }
+  .post-actions { padding-top: 11px; }
+  .profile-page { margin: 0 auto; }
+  .profile-summary {
+    grid-template-columns: 82px minmax(0,1fr); gap: 13px;
+    padding: 17px 12px 22px; margin: 0 auto 18px; min-height: 0;
+    background: #fff; border: 1px solid var(--ig-mobile-line); border-radius: 16px;
+  }
+  .profile-avatar { width: 72px; height: 72px; font-size: 28px; }
+  .profile-title-row { flex-wrap: wrap; gap: 7px; margin: 0 0 12px; }
+  .profile-title-row h1 { width: 100%; font-size: 18px; margin: 0; }
+  .profile-stats { gap: 12px; flex-wrap: wrap; font-size: 12px; margin-bottom: 10px; }
+  .profile-tabs { height: 48px; gap: 0; justify-content: space-around; }
+  .profile-tabs .selected { height: 48px; }
+  .profile-grid { gap: 2px; }
+  .p3-wrap { width: 100%; padding: 0 0 20px; margin: 0 auto; }
+  .p3-head { display: flex; align-items: center; justify-content: space-between; padding: 5px 3px 13px; }
+  .p3-head h1 { font-size: 26px; margin: 0; }
+  .p3-modes {
+    display: grid; grid-template-columns: repeat(4,minmax(0,1fr));
+    gap: 7px; margin: 14px 0;
+  }
+  .p3-modes a {
+    min-height: 43px; display: flex; align-items: center; justify-content: center;
+    padding: 8px 3px; border: 1px solid #dce3ef; border-radius: 11px;
+    background: #fff; color: #34435e; font-size: 10px; font-weight: 800;
+    letter-spacing: .2px; white-space: nowrap;
+  }
+  .p3-modes a.active { background: var(--ig-mobile-navy); color: #fff; border-color: var(--ig-mobile-navy); }
+  .p3-card {
+    width: 100%; max-width: none; margin: 0; padding: 16px;
+    border-radius: 17px; background: #fff; color: var(--ig-mobile-ink);
+  }
+  .p3-pickers { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+  .p3-pickers label {
+    min-width: 0; min-height: 135px; padding: 12px 8px;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; gap: 7px; border: 1.5px dashed #bdcbe0;
+    border-radius: 13px; background: #f8faff; color: #263a60;
+  }
+  .p3-pickers span { font-size: 27px; color: var(--ig-mobile-blue); }
+  .p3-pickers b { font-size: 13px; }
+  .p3-pickers small { font-size: 10px; overflow-wrap: anywhere; }
+  .p3-pickers input {
+    width: 100%; max-width: 100%; min-width: 0; padding: 7px 5px;
+    font-size: 10px; border: 1px solid #dce3ef; border-radius: 9px;
+    background: #fff; color: #516079;
+  }
+  .p3-card > label { margin: 17px 0 0; color: #34435e; font-size: 13px; }
+  .p3-card textarea, .p3-card select, .p3-comment input {
+    width: 100%; min-height: 48px; margin-top: 7px; padding: 12px;
+    background: #fff; color: #1c2940; border: 1px solid #dce3ef; border-radius: 11px;
+    font-size: 14px;
+  }
+  .p3-card textarea { min-height: 105px; }
+  .p3-actions { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 18px; }
+  .p3-btn { min-height: 45px; padding: 12px 17px; border-radius: 11px; }
+  .p3-story-list { gap: 15px; overflow-x: auto; }
+  .p3-story-list span { width: 61px; height: 61px; flex: 0 0 61px; }
+  .p3-cine { width: 100%; max-width: 520px; margin: 12px auto; padding: 11px; border: 1px solid var(--ig-mobile-line); border-radius: 16px; background: #fff; }
+  .p3-cine video { width: 100%; max-height: 72vh; border-radius: 11px; background: #101522; }
+  .form-card { margin: 12px 0; padding: 19px; border-radius: 16px; }
+  .narrow { margin: 15px auto; }
+  .feature-placeholder { margin: 12px 0; padding: 35px 18px; border-radius: 16px; }
+  footer { padding: 18px 12px 24px; font-size: 11px; }
+  .ig-mobile-nav {
+    position: fixed; z-index: 120; left: 0; right: 0; bottom: 0;
+    min-height: calc(62px + env(safe-area-inset-bottom));
+    padding: 7px 8px calc(7px + env(safe-area-inset-bottom));
+    display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); align-items: center;
+    background: rgba(255,255,255,.97); border-top: 1px solid var(--ig-mobile-line);
+    box-shadow: 0 -5px 20px rgba(20,40,75,.06); backdrop-filter: blur(14px);
+  }
+  .ig-mobile-nav a {
+    min-width: 0; min-height: 46px; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 2px; color: #69758b;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .ig-mobile-nav .ig-nav-ico { font-size: 22px; line-height: 23px; font-weight: 700; color: var(--ig-mobile-navy); }
+  .ig-mobile-nav small { font-size: 10px; font-weight: 650; letter-spacing: .1px; }
+  .ig-mobile-nav a:active { opacity: .65; }
+  .notice { margin: 0 0 12px; }
+  input, textarea, select, button, .primary-link { font-size: 14px; }
+}
+@media (min-width: 651px) and (max-width: 768px) {
+  .wrap { padding-left: 20px; padding-right: 20px; }
+  .p3-wrap { max-width: 680px; }
+}

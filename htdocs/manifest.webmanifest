@@ -1,0 +1,30 @@
+{
+  "id": "./",
+  "name": "IndiGram — Indian Connect",
+  "short_name": "IndiGram",
+  "description": "Connect with your community on IndiGram.",
+  "start_url": "./feed.php",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#090b10",
+  "theme_color": "#090b10",
+  "categories": [
+    "social",
+    "communication"
+  ],
+  "icons": [
+    {
+      "src": "assets/icons/indigram-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/indigram-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
